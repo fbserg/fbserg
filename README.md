@@ -1,6 +1,6 @@
 <img align="right" width="150" src="art/cannon.png" alt="A tree stump in a headset fires a cannon">
 
-I point coding agents at whatever I got curious about that week. The results are below.
+I never wonder if I could. I just yeet an agent at it and hope for the best.
 
 > I gave eight models 866,457 Toronto expense records and asked each one to find something funny.
 >
