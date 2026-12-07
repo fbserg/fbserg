@@ -1,6 +1,6 @@
-<img align="right" width="150" src="art/cannon.png" alt="A tree stump in a headset fires a cannon">
+<img align="right" width="120" src="art/cannon.png" alt="A tree stump in a headset fires a cannon">
 
-I never wonder if I could, I just yeet an agent at it and hope for the best.
+### I never wonder if I could, I just yeet an agent at it and hope for the best.
 
 <br clear="right">
 
