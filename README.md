@@ -1,6 +1,6 @@
 <img align="right" width="150" src="art/cannon.png" alt="A tree stump in a headset fires a cannon">
 
-I write software for tree crews. Everything else on this page is what my agents and I get up to after hours.
+I point coding agents at whatever I got curious about that week. The results are below.
 
 > I gave eight models 866,457 Toronto expense records and asked each one to find something funny.
 >
