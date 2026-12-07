@@ -16,6 +16,4 @@ I point coding agents at whatever I got curious about that week. The results are
 </tr>
 </table>
 
-Also **[fit](https://github.com/fbserg/fit)**, a training program with the retracted derivations left in, and **[skill-issue](https://github.com/fbserg/skill-issue)**, my agent skills for Claude and Codex.
-
-[@slongname on X](https://x.com/slongname)
+Also **[skill-issue](https://github.com/fbserg/skill-issue)**, my agent skills for Claude and Codex.
